@@ -109,6 +109,5 @@ login.html                # Login page HTML,CSS,JS
 
 
 <div align="center">
-    <p>Made with ❤️ by <b>Muhammad Hamza</b></p>
 <p>© 2025 Stream Box. All Rights Reserved.</p>
 </div>
